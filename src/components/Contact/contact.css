@@ -1,0 +1,33 @@
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 2rem;
+  color: #0a66c2;
+  margin-bottom: 20px;
+}
+
+.contact-message {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.contact-links a {
+  color: #0a66c2;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.contact-links a:hover {
+  text-decoration: underline;
+}

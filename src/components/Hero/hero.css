@@ -1,0 +1,41 @@
+.hero {
+  padding: 80px 20px 60px;
+  background-color: #f5f9ff;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #0a66c2;
+}
+
+.hero-content h2 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.hero-content p {
+  font-size: 1rem;
+  color: #555;
+  max-width: 600px;
+  margin: auto;
+  margin-bottom: 30px;
+}
+
+.hero-links a {
+  margin: 0 12px;
+  padding: 10px 16px;
+  background-color: #0a66c2;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.hero-links a:hover {
+  background-color: #004182;
+}

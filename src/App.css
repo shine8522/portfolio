@@ -1,38 +1,35 @@
-.App {
-  text-align: center;
+/* Default (Light) Theme */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdfdfd;
+  color: #1a1a1a;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.app {
+  /* max-width: 1000px; */
+  margin: auto;
+  /* padding: 20px; */
+  line-height: 1.6;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+section {
+  margin-bottom: 60px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Dark Mode */
+.app.dark {
+  background-color: #121212;
+  color: #e0e0e0;
 }
 
-.App-link {
-  color: #61dafb;
+.app.dark a {
+  color: #90caf9;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.app.dark .experience-card,
+.app.dark .project-card,
+.app.dark .edu-card {
+  background-color: #1e1e1e;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.05);
 }
