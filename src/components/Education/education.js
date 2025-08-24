@@ -4,25 +4,30 @@ import './education.css';
 export default function Education() {
   return (
     <section className="education" id="education">
-      <h2>Education</h2>
+      <h2 className="education-title">Education</h2>
 
-      <div className="edu-card">
-        <h3>Thapar Institute of Engineering and Technology</h3>
-        <p className="edu-details">
-          B.Tech – Electronics and Communication Engineering  
-          <br />
-          GPA: 8.7 | 2020 – 2024
-        </p>
-      </div>
+      <div className="education-timeline">
+        {/* Thapar University */}
+        <div className="edu-card">
+          <div className="edu-header">
+            <h3>Thapar Institute of Engineering and Technology</h3>
+            <span className="edu-duration">2020 – 2024</span>
+          </div>
+          <p className="edu-details">
+            B.Tech – Electronics and Communication Engineering <br />
+            <strong>GPA: 8.7</strong>
+          </p>
+        </div>
 
-      <div className="edu-card">
-        <h3>S.B.P.D.A.V. Centenary Public School</h3>
-        <p className="edu-details">
-          Class XII – CBSE | GPA: 94.6% | 2019 – 2020
-        </p>
-        <p className="edu-details">
-          Class X – CBSE | GPA: 86.6% | 2017 – 2018
-        </p>
+        {/* High School */}
+        <div className="edu-card">
+          <div className="edu-header">
+            <h3>S.B.P.D.A.V. Centenary Public School</h3>
+            <span className="edu-duration">2017 – 2020</span>
+          </div>
+          <p className="edu-details">Class XII – CBSE | <strong>94.6%</strong> (2019 – 2020)</p>
+          <p className="edu-details">Class X – CBSE | <strong>86.6%</strong> (2017 – 2018)</p>
+        </div>
       </div>
     </section>
   );

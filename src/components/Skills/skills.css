@@ -1,44 +1,94 @@
 .skills {
-  padding: 40px 20px;
+  padding: 60px 20px;
   text-align: center;
+  background: #f9fbff; /* light neutral bg */
 }
 
-.skills h2 {
-  font-size: 2rem;
+.skills-title {
+  font-size: 2.2rem;
   color: #0a66c2;
-  margin-bottom: 30px;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+/* Grid Layout for Categories */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .skills-category {
-  background-color: #f8fafd;
-  padding: 20px;
-  margin-bottom: 20px;
-  border-radius: 10px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skills-category:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
 }
 
 .skills-category h3 {
-  font-size: 1.2rem;
+  font-size: 1.3rem;
   color: #0a66c2;
-  margin-bottom: 12px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  border-bottom: 2px solid #eaf3ff;
+  padding-bottom: 8px;
 }
 
+/* Skill Items */
 .skills-category ul {
   list-style: none;
   padding: 0;
-  margin: 0 auto;
-  max-width: 700px;
+  margin: 0;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 10px;
+  gap: 12px;
 }
 
 .skills-category ul li {
+  display: flex;              /* for icon + text */
+  align-items: center;        /* vertical align */
+  gap: 8px;                   /* space between icon and text */
   background-color: #eaf3ff;
   color: #0a66c2;
   padding: 8px 14px;
-  border-radius: 5px;
-  font-size: 0.95rem;
+  border-radius: 20px; /* pill look */
+  font-size: 0.9rem;
   font-weight: 500;
+  border: 1px solid #cddff5;
+  transition: all 0.3s ease;
+}
+
+.skills-category ul li svg {
+  font-size: 1.1rem; /* consistent icon size */
+}
+
+.skills-category ul li:hover {
+  background-color: #0a66c2;
+  color: #fff;
+  cursor: default;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .skills-title {
+    font-size: 1.8rem;
+  }
+
+  .skills-category h3 {
+    font-size: 1.1rem;
+  }
+
+  .skills-category ul li {
+    font-size: 0.85rem;
+    padding: 6px 12px;
+  }
 }

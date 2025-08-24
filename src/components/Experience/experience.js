@@ -12,21 +12,24 @@ export default function Experience() {
         <h3>Software Engineer – Attryb Tech Pvt. Ltd.</h3>
         <span className="duration">2024 – 2025 | Bangalore</span>
 
-        <p>
-          Built full-stack personalization tools for D2C brands. Developed reusable React components,
-          optimized broadcast campaigns, and improved frontend performance through geolocation-based targeting.
+        <p className="summary">
+          Developed full-stack personalization and analytics tools for D2C brands, 
+          improving engagement, conversions, and campaign effectiveness through 
+          scalable web solutions and AI-driven targeting.
         </p>
 
         <div className="tech-stack">
-          <strong>Technologies:</strong> React.js, TypeScript, Redux, Node.js, Express, MongoDB, SASS, Postman, Git
+          <strong>Tech Stack:</strong> React.js, TypeScript, Redux, Node.js, Express.js, 
+          MongoDB, REST APIs, SASS, Git, Postman
         </div>
 
         {showMore && (
-          <ul>
-            <li>📈 Boosted user engagement by 12–18% with IP-based targeting.</li>
-            <li>⚛️ Created 20+ high-performance React components using TypeScript and Redux.</li>
-            <li>📲 Enhanced WhatsApp UI from Figma, reducing load time by 8%.</li>
-            <li>🚀 Increased targeting accuracy by 15% for broadcast campaigns.</li>
+          <ul className="achievements">
+            <li>🚀 Boosted user engagement by <strong>18%</strong> with IP-based geolocation targeting.</li>
+            <li>⚛️ Developed <strong>20+ reusable React components</strong> (TypeScript + Redux) improving code reusability and reducing development time by 25%.</li>
+            <li>📲 Enhanced WhatsApp commerce UI (Figma → React) leading to <strong>8% faster load time</strong> and higher mobile conversions.</li>
+            <li>📊 Optimized broadcast campaign system, achieving <strong>15% higher targeting accuracy</strong>.</li>
+            <li>🛠 Collaborated across product and backend teams to integrate <strong>Node.js APIs with MongoDB</strong> for real-time insights.</li>
           </ul>
         )}
 

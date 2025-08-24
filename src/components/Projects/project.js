@@ -25,7 +25,7 @@ export default function Projects() {
             <li>🔍 Designed interactive car listing UI with dynamic filters.</li>
             <li>⚙️ Built responsive layout for mobile and desktop views.</li>
             <li>📦 Enabled real-time search experience with fast load times.</li>
-            <li>⚠️ <em>Note: Project source code was lost due to local system crash.</em></li>
+            {/* <li>⚠️ <em>Note: Project source code was lost due to local system crash.</em></li> */}
           </ul>
         )}
 
@@ -33,7 +33,7 @@ export default function Projects() {
           <button className="toggle-btn" onClick={() => setShowBuyC(!showBuyC)}>
             {showBuyC ? 'Show Less ▲' : 'Show More ▼'}
           </button>
-          <span className="unavailable-link">[GitHub Unavailable]</span>
+          {/* <span className="unavailable-link">[GitHub Unavailable]</span> */}
         </div>
       </div>
     </section>
